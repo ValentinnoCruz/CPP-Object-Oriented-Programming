@@ -1,0 +1,6 @@
+Testing One, Two, Three.
+
+This is a TEST for CIS17a, Dr. LEHR Class. This is to CHECK and MakE suRE all 
+UPPER CASE WORDS, are Now Lower Case.
+
+END TEST.
