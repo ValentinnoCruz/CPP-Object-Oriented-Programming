@@ -1,0 +1,6 @@
+Testing one, two, three.
+
+This is a test for cis17a, dr. Lehr class. This is to check and make sure all 
+upper case words, are now lower case.
+
+End test.
