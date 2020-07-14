@@ -1,19 +1,9 @@
-/* 
- * File:   main.cpp
- * Author: Valentinno Cruz
- * Created on July 13th, 2020, 08:15 AM 
- * Purpose:  Yahtzee Project 1
- */
-
-
-//System Libraries Here
 #include<iostream>
 #include<string>
 #include<ctime>
 #include<iomanip>
 using namespace std;
 
-//declare variables 
 const int totalDice = 5;
 
 struct Dice
